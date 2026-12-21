@@ -1,0 +1,516 @@
+{
+  "name": "New experiment",
+  "grid": {
+    "width": 13,
+    "height": 10,
+    "pieces": [
+      {
+        "coord": {
+          "x": 1,
+          "y": 0
+        },
+        "flags": 1,
+        "states": [
+          {
+            "type": "InputSwitch",
+            "activeState": 0,
+            "randomize": true,
+            "name": "A-bit",
+            "states": [
+              "0",
+              "1"
+            ],
+            "probability": 0.5
+          }
+        ]
+      },
+      {
+        "coord": {
+          "x": 1,
+          "y": 3
+        },
+        "flags": 1,
+        "states": [
+          {
+            "type": "SinglePhotonSource",
+            "active": true,
+            "rotation": 0,
+            "polarization": 0,
+            "phaseShift": 0,
+            "wavelength": "AutoUnique"
+          },
+          {
+            "type": "SinglePhotonSource",
+            "active": true,
+            "rotation": 0,
+            "polarization": 0.25,
+            "phaseShift": 0,
+            "wavelength": "AutoUnique"
+          }
+        ]
+      },
+      {
+        "coord": {
+          "x": 2,
+          "y": 0
+        },
+        "flags": 1,
+        "states": [
+          {
+            "type": "InputSwitch",
+            "activeState": 0,
+            "randomize": true,
+            "name": "A-basis",
+            "states": [
+              "+",
+              "X"
+            ],
+            "probability": 0.5
+          }
+        ]
+      },
+      {
+        "coord": {
+          "x": 2,
+          "y": 3
+        },
+        "flags": 3,
+        "states": [
+          {
+            "type": "FaradayRotator",
+            "rotation": 0,
+            "polarizationRotation": 0
+          },
+          {
+            "type": "FaradayRotator",
+            "rotation": 0,
+            "polarizationRotation": 0.125
+          }
+        ]
+      },
+      {
+        "coord": {
+          "x": 2,
+          "y": 7
+        },
+        "flags": 1,
+        "states": [
+          {
+            "type": "Comment",
+            "text": "E1",
+            "size": {
+              "x": 1,
+              "y": 1
+            }
+          }
+        ]
+      },
+      {
+        "coord": {
+          "x": 3,
+          "y": 3
+        },
+        "flags": 3,
+        "states": [
+          {
+            "type": "Mirror",
+            "rotation": 5
+          }
+        ]
+      },
+      {
+        "coord": {
+          "x": 3,
+          "y": 5
+        },
+        "flags": 3,
+        "states": [
+          {
+            "type": "FaradayRotator",
+            "rotation": 1,
+            "polarizationRotation": 0
+          },
+          {
+            "type": "FaradayRotator",
+            "rotation": 1,
+            "polarizationRotation": 0.125
+          }
+        ]
+      },
+      {
+        "coord": {
+          "x": 3,
+          "y": 6
+        },
+        "flags": 3,
+        "states": [
+          {
+            "type": "PolarizingBeamSplitter",
+            "rotation": 1,
+            "reflectance": 1
+          }
+        ]
+      },
+      {
+        "coord": {
+          "x": 3,
+          "y": 7
+        },
+        "flags": 3,
+        "states": [
+          {
+            "type": "Detector",
+            "rotation": 1,
+            "cartoonStyle": true,
+            "detectAllDirections": false
+          }
+        ]
+      },
+      {
+        "coord": {
+          "x": 5,
+          "y": 3
+        },
+        "flags": 1,
+        "states": [
+          {
+            "type": "InputSwitch",
+            "activeState": 0,
+            "randomize": true,
+            "name": "E-basis",
+            "states": [
+              "+",
+              "X"
+            ],
+            "probability": 0.5
+          }
+        ]
+      },
+      {
+        "coord": {
+          "x": 5,
+          "y": 5
+        },
+        "flags": 1,
+        "states": [
+          {
+            "type": "Comment",
+            "text": "E0",
+            "size": {
+              "x": 1,
+              "y": 1
+            }
+          }
+        ]
+      },
+      {
+        "coord": {
+          "x": 5,
+          "y": 6
+        },
+        "flags": 3,
+        "states": [
+          {
+            "type": "Detector",
+            "rotation": 2,
+            "cartoonStyle": true,
+            "detectAllDirections": false
+          }
+        ]
+      },
+      {
+        "coord": {
+          "x": 5,
+          "y": 8
+        },
+        "flags": 1,
+        "states": [
+          {
+            "type": "OutputCounter",
+            "name": "E-bit"
+          }
+        ]
+      },
+      {
+        "coord": {
+          "x": 6,
+          "y": 6
+        },
+        "flags": 3,
+        "states": [
+          {
+            "type": "SinglePhotonSource",
+            "active": false,
+            "rotation": 0,
+            "polarization": 0,
+            "phaseShift": 0,
+            "wavelength": "Blue"
+          },
+          {
+            "type": "SinglePhotonSource",
+            "active": true,
+            "rotation": 0,
+            "polarization": 0.25,
+            "phaseShift": 0,
+            "wavelength": "Blue"
+          }
+        ]
+      },
+      {
+        "coord": {
+          "x": 7,
+          "y": 3
+        },
+        "flags": 3,
+        "states": [
+          {
+            "type": "Mirror",
+            "rotation": 6
+          }
+        ]
+      },
+      {
+        "coord": {
+          "x": 7,
+          "y": 5
+        },
+        "flags": 3,
+        "states": [
+          {
+            "type": "FaradayRotator",
+            "rotation": 1,
+            "polarizationRotation": 0
+          },
+          {
+            "type": "FaradayRotator",
+            "rotation": 1,
+            "polarizationRotation": 0.125
+          }
+        ]
+      },
+      {
+        "coord": {
+          "x": 7,
+          "y": 6
+        },
+        "flags": 3,
+        "states": [
+          {
+            "type": "PolarizingBeamSplitter",
+            "rotation": 0,
+            "reflectance": 1
+          }
+        ]
+      },
+      {
+        "coord": {
+          "x": 7,
+          "y": 7
+        },
+        "flags": 3,
+        "states": [
+          {
+            "type": "SinglePhotonSource",
+            "active": false,
+            "rotation": 1,
+            "polarization": 0.25,
+            "phaseShift": 0,
+            "wavelength": "Red"
+          },
+          {
+            "type": "SinglePhotonSource",
+            "active": true,
+            "rotation": 1,
+            "polarization": 0,
+            "phaseShift": 0,
+            "wavelength": "Red"
+          }
+        ]
+      },
+      {
+        "coord": {
+          "x": 8,
+          "y": 0
+        },
+        "flags": 1,
+        "states": [
+          {
+            "type": "InputSwitch",
+            "activeState": 1,
+            "randomize": true,
+            "name": "B-basis",
+            "states": [
+              "+",
+              "X"
+            ],
+            "probability": 0.5
+          }
+        ]
+      },
+      {
+        "coord": {
+          "x": 8,
+          "y": 3
+        },
+        "flags": 3,
+        "states": [
+          {
+            "type": "FaradayRotator",
+            "rotation": 2,
+            "polarizationRotation": 0
+          },
+          {
+            "type": "FaradayRotator",
+            "rotation": 2,
+            "polarizationRotation": 0.125
+          }
+        ]
+      },
+      {
+        "coord": {
+          "x": 9,
+          "y": 0
+        },
+        "flags": 1,
+        "states": [
+          {
+            "type": "Comment",
+            "text": "B1",
+            "size": {
+              "x": 1,
+              "y": 1
+            }
+          }
+        ]
+      },
+      {
+        "coord": {
+          "x": 9,
+          "y": 1
+        },
+        "flags": 3,
+        "states": [
+          {
+            "type": "Detector",
+            "rotation": 3,
+            "cartoonStyle": true,
+            "detectAllDirections": false
+          }
+        ]
+      },
+      {
+        "coord": {
+          "x": 9,
+          "y": 3
+        },
+        "flags": 3,
+        "states": [
+          {
+            "type": "PolarizingBeamSplitter",
+            "rotation": 0,
+            "reflectance": 1
+          }
+        ]
+      },
+      {
+        "coord": {
+          "x": 10,
+          "y": 3
+        },
+        "flags": 3,
+        "states": [
+          {
+            "type": "Detector",
+            "rotation": 2,
+            "cartoonStyle": true,
+            "detectAllDirections": false
+          }
+        ]
+      },
+      {
+        "coord": {
+          "x": 11,
+          "y": 1
+        },
+        "flags": 1,
+        "states": [
+          {
+            "type": "OutputCounter",
+            "name": "B-bit"
+          }
+        ]
+      },
+      {
+        "coord": {
+          "x": 11,
+          "y": 3
+        },
+        "flags": 1,
+        "states": [
+          {
+            "type": "Comment",
+            "text": "B0",
+            "size": {
+              "x": 1,
+              "y": 1
+            }
+          }
+        ]
+      }
+    ],
+    "wires": [
+      {
+        "src": 0,
+        "dst": 1,
+        "dst_input": 0
+      },
+      {
+        "src": 2,
+        "dst": 3,
+        "dst_input": 0
+      },
+      {
+        "src": 18,
+        "dst": 19,
+        "dst_input": 0
+      },
+      {
+        "src": 21,
+        "dst": 24,
+        "dst_input": 0
+      },
+      {
+        "src": 8,
+        "dst": 17,
+        "dst_input": 0
+      },
+      {
+        "src": 11,
+        "dst": 13,
+        "dst_input": 0
+      },
+      {
+        "src": 8,
+        "dst": 12,
+        "dst_input": 0
+      },
+      {
+        "src": 9,
+        "dst": 6,
+        "dst_input": 0
+      },
+      {
+        "src": 9,
+        "dst": 15,
+        "dst_input": 0,
+        "pins": [
+          {
+            "x": 7,
+            "y": 5.5
+          }
+        ]
+      }
+    ]
+  },
+  "version": "3"
+}

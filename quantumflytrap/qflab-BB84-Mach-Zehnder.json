@@ -1,0 +1,277 @@
+{
+  "name": "New experiment",
+  "grid": {
+    "width": 13,
+    "height": 10,
+    "pieces": [
+      {
+        "coord": {
+          "x": 2,
+          "y": 3
+        },
+        "flags": 3,
+        "states": [
+          {
+            "type": "SinglePhotonSource",
+            "active": true,
+            "rotation": 0,
+            "polarization": 0,
+            "phaseShift": 0,
+            "wavelength": "AutoUnique"
+          }
+        ]
+      },
+      {
+        "coord": {
+          "x": 2,
+          "y": 4
+        },
+        "flags": 1,
+        "states": [
+          {
+            "type": "InputSwitch",
+            "activeState": 1,
+            "randomize": true,
+            "name": "Alice-bit",
+            "states": [
+              "0",
+              "1"
+            ],
+            "probability": 0.5
+          }
+        ]
+      },
+      {
+        "coord": {
+          "x": 2,
+          "y": 5
+        },
+        "flags": 1,
+        "states": [
+          {
+            "type": "InputSwitch",
+            "activeState": 0,
+            "randomize": true,
+            "name": "Alice-shift",
+            "states": [
+              "+",
+              "X"
+            ],
+            "probability": 0.5
+          }
+        ]
+      },
+      {
+        "coord": {
+          "x": 4,
+          "y": 3
+        },
+        "flags": 3,
+        "states": [
+          {
+            "type": "BeamSplitter",
+            "rotation": 5,
+            "reflectance": 0.5,
+            "reflectionPhase": 0.25
+          }
+        ]
+      },
+      {
+        "coord": {
+          "x": 4,
+          "y": 4
+        },
+        "flags": 1,
+        "states": [
+          {
+            "type": "Glass",
+            "phaseShift": 0
+          },
+          {
+            "type": "Glass",
+            "phaseShift": 0.5
+          }
+        ]
+      },
+      {
+        "coord": {
+          "x": 4,
+          "y": 5
+        },
+        "flags": 1,
+        "states": [
+          {
+            "type": "Glass",
+            "phaseShift": 0
+          },
+          {
+            "type": "Glass",
+            "phaseShift": 0.25
+          }
+        ]
+      },
+      {
+        "coord": {
+          "x": 4,
+          "y": 6
+        },
+        "flags": 3,
+        "states": [
+          {
+            "type": "Mirror",
+            "rotation": 5
+          }
+        ]
+      },
+      {
+        "coord": {
+          "x": 9,
+          "y": 3
+        },
+        "flags": 3,
+        "states": [
+          {
+            "type": "Mirror",
+            "rotation": 5
+          }
+        ]
+      },
+      {
+        "coord": {
+          "x": 9,
+          "y": 4
+        },
+        "flags": 1,
+        "states": [
+          {
+            "type": "Glass",
+            "phaseShift": 0
+          },
+          {
+            "type": "Glass",
+            "phaseShift": 0.25
+          }
+        ]
+      },
+      {
+        "coord": {
+          "x": 9,
+          "y": 6
+        },
+        "flags": 3,
+        "states": [
+          {
+            "type": "BeamSplitter",
+            "rotation": 5,
+            "reflectance": 0.5,
+            "reflectionPhase": 0.25
+          }
+        ]
+      },
+      {
+        "coord": {
+          "x": 9,
+          "y": 8
+        },
+        "flags": 3,
+        "states": [
+          {
+            "type": "Detector",
+            "rotation": 1,
+            "cartoonStyle": true,
+            "detectAllDirections": false
+          }
+        ]
+      },
+      {
+        "coord": {
+          "x": 11,
+          "y": 4
+        },
+        "flags": 1,
+        "states": [
+          {
+            "type": "InputSwitch",
+            "activeState": 1,
+            "randomize": true,
+            "name": "Bob-basis",
+            "states": [
+              "0",
+              "1"
+            ],
+            "probability": 0.5
+          }
+        ]
+      },
+      {
+        "coord": {
+          "x": 11,
+          "y": 6
+        },
+        "flags": 3,
+        "states": [
+          {
+            "type": "Detector",
+            "rotation": 2,
+            "cartoonStyle": true,
+            "detectAllDirections": false
+          }
+        ]
+      },
+      {
+        "coord": {
+          "x": 11,
+          "y": 8
+        },
+        "flags": 1,
+        "states": [
+          {
+            "type": "OutputCounter",
+            "name": "B0"
+          }
+        ]
+      },
+      {
+        "coord": {
+          "x": 12,
+          "y": 8
+        },
+        "flags": 1,
+        "states": [
+          {
+            "type": "OutputCounter",
+            "name": "B1"
+          }
+        ]
+      }
+    ],
+    "wires": [
+      {
+        "src": 2,
+        "dst": 5,
+        "dst_input": 0
+      },
+      {
+        "src": 1,
+        "dst": 4,
+        "dst_input": 0
+      },
+      {
+        "src": 11,
+        "dst": 8,
+        "dst_input": 0
+      },
+      {
+        "src": 10,
+        "dst": 13,
+        "dst_input": 0
+      },
+      {
+        "src": 12,
+        "dst": 14,
+        "dst_input": 0
+      }
+    ]
+  },
+  "version": "3"
+}
